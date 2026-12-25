@@ -22,3 +22,30 @@ Thumbs.db
 # Data
 data/private/
 data/raw/personal/
+
+
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+.vscode/
+.DS_Store
+Thumbs.db
+
+backend_git_backup/
